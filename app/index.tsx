@@ -1,14 +1,21 @@
-import { Text, View } from "@/tw";
+import { Link } from "expo-router";
+import { Pressable, Text, View } from "@/tw";
 
 export default function Index() {
   return (
-    <View className="flex-1 justify-center items-center">
-      <Text className="h1 mt-90 text-center text-lingua-purple">
-        Mezlon
+    <View className="flex-1 items-center justify-center bg-background px-6">
+      <Text className="h1 text-center text-lingua-purple">Mezlon</Text>
+      <Text className="body-lg mt-3 text-center text-text-secondary">
+        Learn languages with your AI teacher.
       </Text>
-      <Text>
-        Be ready to join my link
-      </Text>
+      <Link href="./onboarding" asChild>
+        <Pressable
+          accessibilityRole="button"
+          className="mt-8 rounded-control bg-lingua-purple px-7 py-4"
+        >
+          <Text className="h4 text-white">Open onboarding</Text>
+        </Pressable>
+      </Link>
     </View>
   );
 }
