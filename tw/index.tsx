@@ -1,5 +1,6 @@
 import { useCssElement } from "react-native-css";
 import type { ComponentProps } from "react";
+import { Image as ExpoImage } from "expo-image";
 import {
   Pressable as RNPressable,
   ScrollView as RNScrollView,
@@ -28,6 +29,10 @@ export function TextInput(
   props: WithClassName<ComponentProps<typeof RNTextInput>>,
 ) {
   return useCssElement(RNTextInput, props, { className: "style" });
+}
+
+export function Image(props: WithClassName<ComponentProps<typeof ExpoImage>>) {
+  return useCssElement(ExpoImage, props, { className: "style" });
 }
 
 export function ScrollView(
