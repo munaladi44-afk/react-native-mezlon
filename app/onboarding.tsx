@@ -58,7 +58,7 @@ export default function OnboardingScreen() {
           </View>
         </View>
 
-        <Link href="/" asChild>
+        <Link href="/sign-up" asChild>
           <Pressable
             accessibilityRole="button"
             className="relative mt-2 flex-row items-center justify-center rounded-[22px] bg-lingua-purple py-3.5 active:bg-lingua-deep-purple max-[375px]:py-2.5"
