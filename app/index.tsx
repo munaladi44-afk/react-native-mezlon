@@ -1,5 +1,5 @@
-import { Link } from "expo-router";
 import { Pressable, Text, View } from "@/tw";
+import { Link } from "expo-router";
 
 export default function Index() {
   return (
